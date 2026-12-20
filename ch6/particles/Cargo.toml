@@ -1,0 +1,9 @@
+[package]
+name = "particles"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.8"
+piston_window = "0.117.0"
+piston2d-graphics = "0.39"
